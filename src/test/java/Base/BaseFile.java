@@ -16,6 +16,7 @@ public class BaseFile {
 
     @BeforeMethod
     public void setup() {
+        //new change
         WebDriverManager.chromedriver().setup();
         driver = new ChromeDriver();
         driver.manage().window().maximize();
